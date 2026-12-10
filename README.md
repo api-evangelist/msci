@@ -99,8 +99,8 @@ Model Context Protocol servers that expose the API to agents.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Msci Authentication](https://apis.io/security/msci/msci-authentication/)
-- [Msci Domain Security](https://apis.io/security/msci/msci-domain-security/)
+- [MSCI Authentication](https://apis.io/security/msci/msci-authentication/)
+- [MSCI Domain Security](https://apis.io/security/msci/msci-domain-security/)
 
 ## Where to find this API
 
@@ -115,7 +115,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 21.7** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 23.8** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -124,9 +124,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 18.2 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 27.6 |
+| Access clarity | 42.6 |
 
-**Agent readiness 15.1** — agent-aware
+**Agent readiness 14.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -149,8 +149,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/msci/](https://apis.io/providers/msci/).
 
